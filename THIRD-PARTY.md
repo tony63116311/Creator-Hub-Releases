@@ -23,3 +23,10 @@ The downloadable archive includes the libde265 source patch, license texts for t
 - yt-dlp and Node.js are independently distributed command-line tools. [yt-dlp](https://github.com/yt-dlp/yt-dlp#license) and [Node.js](https://github.com/nodejs/node/blob/main/LICENSE) provide their notices and source.
 - Pixel Peep tutorial footage uses [Earth Views from the International Space Station](https://images.nasa.gov/details/Earth%20Views%20from%20the%20International%20Space%20Station), courtesy of NASA.
 
+## Clipko 0.2.0 document and model previews
+
+Clipko includes LibreOffice 26.8.3 for document previews and Blender 5.3.0 for model previews. Their license texts and notices are included with the respective runtimes. The Blender MAX reader comes from io_scene_max at commit 6030f28430de432cf34354fc62c189d64e271e99.
+
+- [LibreOffice source releases](https://download.documentfoundation.org/libreoffice/src/26.8.3/)
+- [Blender 5.3.0 source](https://projects.blender.org/blender/blender/src/tag/v5.3.0)
+- [MAX reader source and license](https://github.com/nrgsille76/io_scene_max/tree/6030f28430de432cf34354fc62c189d64e271e99)
